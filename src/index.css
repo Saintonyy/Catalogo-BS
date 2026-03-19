@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-graphite: #ECEFF3;
+  --color-cloud: #0B0F14;
+  --color-steel: #1C2530;
+  --color-alloy: #8A939E;
+  --color-lime: #E9FF60;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .neo-surface {
+    background-color: var(--color-cloud);
+    box-shadow: 
+      -2px -2px 8px rgba(255, 255, 255, 0.02),
+      4px 4px 12px rgba(0, 0, 0, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+  }
+  
+  .neo-inset {
+    background-color: var(--color-cloud);
+    box-shadow: 
+      inset -1px -1px 4px rgba(255, 255, 255, 0.02),
+      inset 2px 2px 8px rgba(0, 0, 0, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+  }
+  
+  .neo-dark {
+    background-color: #080B0F;
+    box-shadow: 
+      -4px -4px 12px rgba(255, 255, 255, 0.03),
+      8px 8px 24px rgba(0, 0, 0, 0.9);
+  }
+
+  .vertical-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+}
+
+body {
+  background-color: var(--color-cloud);
+  color: var(--color-graphite);
+  font-family: var(--font-sans);
+}
