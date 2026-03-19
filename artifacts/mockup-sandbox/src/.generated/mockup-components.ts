@@ -4,5 +4,9 @@ export const modules: ModuleMap = {
   "./components/mockups/bold-star-brand/BrandGuidelines.tsx": () => import("../components/mockups/bold-star-brand/BrandGuidelines.tsx"),
   "./components/mockups/bold-star-brand/BrandInAction.tsx": () => import("../components/mockups/bold-star-brand/BrandInAction.tsx"),
   "./components/mockups/bold-star-brand/ColorsTypography.tsx": () => import("../components/mockups/bold-star-brand/ColorsTypography.tsx"),
-  "./components/mockups/bold-star-brand/LogoConcepts.tsx": () => import("../components/mockups/bold-star-brand/LogoConcepts.tsx")
+  "./components/mockups/bold-star-brand/LogoConcepts.tsx": () => import("../components/mockups/bold-star-brand/LogoConcepts.tsx"),
+  "./components/mockups/bold-star-logo-vars/BracketStarMarkFirst.tsx": () => import("../components/mockups/bold-star-logo-vars/BracketStarMarkFirst.tsx"),
+  "./components/mockups/bold-star-logo-vars/LivingStamp.tsx": () => import("../components/mockups/bold-star-logo-vars/LivingStamp.tsx"),
+  "./components/mockups/bold-star-logo-vars/SymbolLanguage.tsx": () => import("../components/mockups/bold-star-logo-vars/SymbolLanguage.tsx"),
+  "./components/mockups/bold-star-logo-vars/TypographicSystem.tsx": () => import("../components/mockups/bold-star-logo-vars/TypographicSystem.tsx")
 };
